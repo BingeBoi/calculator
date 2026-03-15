@@ -1,0 +1,51 @@
+body{
+    margin: 0;
+}
+
+/*<-------------------------------root---------------------->*/
+#calculator{
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/*<-----------------------------calculator---------------------->*/
+
+#container0{
+    border: 2px solid black;
+    width: 20%;
+    height: 50%;
+    display: flex;
+    flex-direction:column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+}
+
+/*<-----------------------------calculator-body---------------------->*/
+
+#screen{
+    border: 2px solid black;
+    width: 80%;
+    height: 30%;
+    
+}
+
+/*<-----------------------------calculator-screen---------------------->*/
+
+.compartment{
+    display: flex;
+    width: 80%;
+    gap: 20px;
+
+}
+.btn{
+    flex:1;
+    height: 50px;
+    font-size: 1.2rem;
+}
+
